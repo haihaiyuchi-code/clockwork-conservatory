@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%276%27 fill=%27%23f2a65a%27/%3E%3C/svg%3E">
+<title>The Clockwork Conservatory — a point-and-click tale</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #07131c; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center;
+           background: radial-gradient(120% 90% at 50% 0%, #12303c 0%, #07131c 62%); }
+  #game { display: block; box-shadow: 0 18px 60px rgba(0,0,0,.55); border-radius: 6px;
+          touch-action: none; cursor: default; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden;
+            clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="The Clockwork Conservatory. A point and click adventure. Click hotspots to walk and interact, choose verbs and inventory objects below, arrow keys walk, Tab cycles hotspots, Q and E cycle inventory objects, Enter interacts, H gives a hint, R restarts."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
